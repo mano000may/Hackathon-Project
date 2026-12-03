@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02",
- "newest_bar": "2026-12-02",
+ "generated": "2026-12-03",
+ "newest_bar": "2026-12-03",
  "stocks": 503,
  "download_failed": [],
  "issues": {
@@ -54,9 +54,6 @@
   ],
   "HOOD": [
    "1 one-day moves over 40%"
-  ],
-  "SNDK": [
-   "1 gaps over a week"
   ],
   "SMCI": [
    "1 one-day moves over 40%"
