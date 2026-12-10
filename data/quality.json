@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "newest_bar": "2026-12-08",
+ "generated": "2026-12-10",
+ "newest_bar": "2026-12-09",
  "stocks": 503,
  "download_failed": [],
  "issues": {
@@ -60,6 +60,9 @@
   ],
   "TRGP": [
    "1 one-day moves over 40%"
+  ],
+  "TECH": [
+   "stale since 2026-12-01, excluded"
   ],
   "KVUE": [
    "stale since 2026-10-30, excluded"
