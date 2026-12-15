@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12",
- "newest_bar": "2026-12-11",
+ "generated": "2026-12-15",
+ "newest_bar": "2026-12-15",
  "stocks": 503,
  "download_failed": [],
  "issues": {
@@ -60,6 +60,9 @@
   ],
   "TRGP": [
    "1 one-day moves over 40%"
+  ],
+  "AES": [
+   "stale since 2026-12-04, excluded"
   ],
   "TECH": [
    "stale since 2026-12-01, excluded"
